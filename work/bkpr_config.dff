@@ -1,0 +1,11 @@
+# Configuration file for BKPR Python
+# Format: KEY = VALUE
+
+SYMMETRY                = C1
+HAMMING_FUNCTION        = LINEAR
+HAMMING_WINDOW_FACTOR   = 0.5
+INPUT_PROJECTIONS_FILE  = /Users/cheriet/Desktop/CODEBUIGBMC/work/subset
+READ_ANGLES_FROM_HEADER = YES
+COMPUTE_WEIGHTS         = NO
+OUTPUT_RECONSTRUCTION_FILE = map_3d_python
+COMPUTE_REPROJECTIONS   = NO
